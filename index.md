@@ -13,3 +13,11 @@
 This is a markdown syntax practice.
 
 ![Image of Yaktocat](https://octodex.github.com/images/yaktocat.png)
+
+``` javascript
+var myVar = "javascript markdown test";
+```
+
+``` python
+print("python markdown test")
+```
