@@ -21,3 +21,7 @@ var myVar = "javascript markdown test";
 ``` python
 print("python markdown test")
 ```
+
+- [x] Turn on GitHub Pages
+- [x] Outline my portfolio
+- [ ] Introduce myself to the world
